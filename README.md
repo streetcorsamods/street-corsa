@@ -28,7 +28,7 @@ zip of its own from the same page, installed from the main screen's Mod Manager.
 only (no admin) and uninstalls from Windows' Installed apps. The releases are unsigned for now, so Windows may warn
 that the installer is unknown (see the [code signing policy](#code-signing-policy)).
 
-Questions, builds and mods: the [Discord](https://discord.gg/x5HXNqjq9N). Bugs: [GitHub issues](https://github.com/streetcorsamods/street-corsa/issues/new/choose).
+Questions and bugs: [GitHub issues](https://github.com/streetcorsamods/street-corsa/issues/new/choose).
 
 ## Tech Stack
 - .NET 10 / WPF / MVVM
