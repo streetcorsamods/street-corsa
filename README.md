@@ -2,7 +2,7 @@
 
 Street Rod-style career mode manager for Assetto Corsa.
 
-**Website: [streetcorsamods.github.io](https://streetcorsamods.github.io/)** (news, downloads, tutorials).
+**Website: [streetcorsamods.com](https://streetcorsamods.com/)** (news, downloads, tutorials).
 
 Street Corsa is free and always will be. If it gave you a good evening, buy me a beer:
 **[Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=BBLVSCJBKK3Q6)**.
@@ -36,7 +36,7 @@ Questions and bugs: [GitHub issues](https://github.com/streetcorsamods/street-co
 - CSP race mode (`apps/new-modes/sc_race`) for in-race judging, telemetry and results
 
 ## Documentation
-Players: the [tutorials on the website](https://streetcorsamods.github.io/tutorials/), or the [player guide](docs/player/README.md) here.
+Players: the [tutorials on the website](https://streetcorsamods.com/tutorials/), or the [player guide](docs/player/README.md) here.
 
 See [docs/CLAUDE.md](docs/CLAUDE.md) for AI context and architecture overview.
 
