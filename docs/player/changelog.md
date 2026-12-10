@@ -6,6 +6,23 @@ weight: 3
 
 # Changelog
 
+## 0.1.8
+
+- **Engine sounds without the hiccup.** Held at steady revs, every engine used to drop out for a tenth of a second
+  about every five seconds, the point where its recording looped. Each loop now joins where its end is in step with
+  its start, so the sound runs on smoothly, and the cockpit sound no longer clicks at the same point.
+- **For modders:** all 38 Street Corsa engine sounds in the 17 engine packs are rebuilt this way, with the same
+  events, levels and GUIDs.
+- **No more phantom supercharger.** Every engine carried a race car's gearbox whine that rose and fell with road
+  speed, not revs, and sounded like a blower on engines that have none. It is now 20 dB quieter: a faint gear hum, as
+  a road car's gearbox makes.
+- **For modders:** the whine is each sound bank's transmission event (a straight-cut gearbox sample from the FMOD
+  template), now at -26 dB instead of -6 in all 38 engine sounds; engine samples, other events and GUIDs are
+  unchanged.
+- **The engine packs with both:** Buick V8 1.2, Cadillac V8 1.2, Chevrolet big block 1.4, small block 1.6 and W 1.2,
+  Ford 385 1.2, Cleveland 1.2, FE 1.3, Falcon six 2.1 and Y-block 1.3, Lincoln V8 1.2, Oldsmobile V8 1.2 and
+  Pontiac V8 1.2. Install them over the old ones from **Mod Manager → Install mods**.
+
 ## 0.1.7
 
 - **Street Rod 0.5.1: the machine shop, kitted out.** Gardena Machine & Engine is a real engine shop now: a column
