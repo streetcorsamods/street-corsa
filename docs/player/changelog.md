@@ -13,6 +13,12 @@ weight: 3
   its start, so the sound runs on smoothly, and the cockpit sound no longer clicks at the same point.
 - **For modders:** all 38 Street Corsa engine sounds in the 17 engine packs are rebuilt this way, with the same
   events, levels and GUIDs; the packs' trunks on SourceForge have them, and each pack's next release brings them.
+- **No more phantom supercharger.** Every engine carried a race car's gearbox whine that rose and fell with road
+  speed, not revs, and sounded like a blower on engines that have none. It is now 20 dB quieter: a faint gear hum, as
+  a road car's gearbox makes.
+- **For modders:** the whine is each sound bank's transmission event (a straight-cut gearbox sample from the FMOD
+  template), now at -26 dB instead of -6 in all 38 engine sounds; engine samples, other events and GUIDs are
+  unchanged, and the packs' trunks on SourceForge have them.
 
 ## 0.1.7
 
